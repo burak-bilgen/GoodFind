@@ -43,7 +43,7 @@ Available in **English, Turkish, German, French, Spanish and Italian**, with sup
 2. Select the **ProjectFlip** scheme and an iPhone simulator, then run.
 3. For a physical iPhone, configure your Apple development team and signing first.
 
-The GitHub project is **Good Find: Buy, Fix & Sell**, with the repository name **`good-find`**. The current app build still uses the earlier **Pazlume** display name; its Xcode target, bundle identity and save paths retain **ProjectFlip**. Dated release records keep the names used at their checkpoints.
+The app currently builds under the display name **Pazlume**; the Xcode project is named **ProjectFlip**.
 
 ## Verify
 
@@ -51,9 +51,7 @@ The GitHub project is **Good Find: Buy, Fix & Sell**, with the repository name *
 bash Scripts/verify.sh
 ```
 
-This validates all six localization catalogs and bundled assets, runs unit and UI tests, checks for recorded runtime warnings, then builds Release for iPhone. Set `TEST_DESTINATION` to choose a simulator and `RESULT_ROOT` to retain results in a specific directory. The [GitHub Actions workflow](.github/workflows/verify.yml) runs the same checks; no remote passing status is claimed here.
-
-The latest gameplay checkpoint passed **202 unit tests**, with focused native UI acceptance for six-language trading, trade history, price learning, client sourcing and large text. See [the exact verification scope](Docs/GAMEPLAY_EXPANSION_2026_10_25.md); overlapping checkpoints are not a new complete-suite result. Physical-device and unassisted human playtesting remain outstanding.
+This validates the localization catalogs and assets, runs unit and UI tests, then builds Release for iPhone. The [CI workflow](.github/workflows/verify.yml) runs the same script.
 
 ## Explore the project
 
@@ -68,7 +66,7 @@ The latest gameplay checkpoint passed **202 unit tests**, with focused native UI
 
 ## Project status
 
-A game in development, prepared for sharing on GitHub. Local release preparation includes an unsigned iPhone archive and store materials; there is no published App Store release. Public support/privacy deployment, Apple distribution signing and submission remain deferred.
+In development and not yet on the App Store. Testing on physical devices is still to be done.
 
 [Documentation](Docs/INDEX.md) · [Development checklist](Docs/DEVELOPMENT_TODO.md) · [Release setup](Release/README.md) · [Playtest guide](Docs/HUMAN_PLAYTEST.md)
 
